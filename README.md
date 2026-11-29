@@ -1,1 +1,1 @@
-# karti-ky
+# karticky
