@@ -1,0 +1,261 @@
+[
+ {
+  "id": "m-sternocleidomastoideus",
+  "name": "m. sternocleidomastoideus",
+  "z": "manubrium sterni a mediální clavicula",
+  "u": "proc. mastoideus, linea nuchae superior",
+  "f": "1str.: kontralaterální rotace a ipsilaterální lateroflexe; 2str.: předklon / záklon hlavy"
+ },
+ {
+  "id": "m-splenius-capitis",
+  "name": "m. splenius capitis",
+  "z": "dolní polovina lig. nuchae, proc. spinosi C7–Th4",
+  "u": "proc. mastoideus, os occipitale",
+  "f": "2str.: extenze Cp a hlavy; 1str.: ipsilaterální rotace a lateroflexe"
+ },
+ {
+  "id": "m-semispinalis-capitis",
+  "name": "m. semispinalis capitis",
+  "z": "Proc. articulares C4–C6, proc. transversi C7–Th6",
+  "u": "Os occipitale mezi linea nuchae superior et inferior",
+  "f": "2str.: extenze Cp a hlavy; 1str.: lateroflexe, kontralaterální rotace"
+ },
+ {
+  "id": "m-obliquus-capitis-inferior",
+  "name": "m. obliquus capitis inferior",
+  "z": "proc. spinosus C2",
+  "u": "proc. transversus C1",
+  "f": "ipsilaterální rotace atlasu a hlavy"
+ },
+ {
+  "id": "m-rectus-capitis-posterior-minor",
+  "name": "m. rectus capitis posterior minor",
+  "z": "tuberculum posterius atlantis (C1)",
+  "u": "linea nuchae inferior",
+  "f": "extenze hlavy; stabilizace AO"
+ },
+ {
+  "id": "m-rectus-capitis-posterior-major",
+  "name": "m. rectus capitis posterior major",
+  "z": "proc. spinosus C2",
+  "u": "linea nuchae inferior",
+  "f": "extenze a ipsilaterální rotace hlavy"
+ },
+ {
+  "id": "m-obliquus-capitis-superior",
+  "name": "m. obliquus capitis superior",
+  "z": "proc. transversus C1",
+  "u": "os occipitale nad linea nuchae inferior",
+  "f": "extenze a ipsilaterální lateroflexe hlavy"
+ },
+ {
+  "id": "oe",
+  "name": "m. obliquus externus abdominis",
+  "z": "5.–12. žebro",
+  "u": "labium laterale cristae iliacae, linea alba",
+  "f": "1str.: kontralaterální rotace a ipsilaterální lateroflexe; 2str.: flexe, břišní lis, expirace"
+ },
+ {
+  "id": "oi",
+  "name": "m. obliquus internus abdominis",
+  "z": "fascia thoracolumbalis, crista iliaca, laterální lig. inguinale",
+  "u": "10.–12. žebro, linea alba, crista pubica, pecten ossis pubis",
+  "f": "1str.: ipsilaterální rotace a lateroflexe; 2str.: flexe trupu, břišní lis, expirace"
+ },
+ {
+  "id": "mm-multifidi",
+  "name": "mm. multifidi",
+  "z": "proc. transversi (a os sacrum)",
+  "u": "proc. spinosi o 2–4 obratle výše",
+  "f": "2str.: extenze páteře; 1str.: kontralaterální rotace; stabilizace"
+ },
+ {
+  "id": "m-quadratus-lumborum",
+  "name": "m. quadratus lumborum",
+  "z": "12. žebro, proc. transversi L1–L4",
+  "u": "crista iliaca, lig. iliolumbale",
+  "f": "1str.: ipsilaterální lateroflexe Lp; 2str.: extenze Lp, fixace 12. žebra"
+ },
+ {
+  "id": "ra",
+  "name": "m. rectus abdominis",
+  "z": "chrupavky 5.–7. žebra, proc. xiphoideus",
+  "u": "crista pubica, tuberculum pubicum, symphysis pubica",
+  "f": "flexe trupu, retroverze pánve, břišní lis, expirace"
+ },
+ {
+  "id": "m-supraspinatus",
+  "name": "m. supraspinatus",
+  "z": "fossa supraspinata",
+  "u": "tuberculum majus",
+  "f": "abdukce paže (zahájení, cca 15°)"
+ },
+ {
+  "id": "m-infraspinatus",
+  "name": "m. infraspinatus",
+  "z": "Fossa infraspinata",
+  "u": "tuberculum majus",
+  "f": "zevní rotace paže"
+ },
+ {
+  "id": "m-teres-minor",
+  "name": "m. teres minor",
+  "z": "Margo lateralis scapulae",
+  "u": "tuberculum majus",
+  "f": "zevní rotace a addukce paže"
+ },
+ {
+  "id": "m-subscapularis",
+  "name": "m. subscapularis",
+  "z": "Fossa subscapularis",
+  "u": "tuberculum minus",
+  "f": "vnitřní rotace paže, pomocná addukce"
+ },
+ {
+  "id": "m-teres-major",
+  "name": "m. teres major",
+  "z": "angulus inferior scapulae",
+  "u": "crista tuberculi minoris",
+  "f": "addukce, extenze, vnitřní rotace paže"
+ },
+ {
+  "id": "pmj",
+  "name": "m. pectoralis major",
+  "z": "clavicula mediálně, sternum + chrupavky 1.–4. žebra, pochva břišních svalů",
+  "u": "crista tuberculi majoris humeri",
+  "f": "addukce, vnitřní rotace, flexe (pars clavicularis); pomocná inspirace"
+ },
+ {
+  "id": "sa",
+  "name": "m. serratus anterior",
+  "z": "1.–9. žebro",
+  "u": "margo medialis scapulae (facies costalis)",
+  "f": "protrakce (abdukce), zevní/vzestupná rotace lopatky; fixace k hrudníku"
+ },
+ {
+  "id": "m-trapezius",
+  "name": "m. trapezius",
+  "z": "protuberantia occipitalis externa, lig. nuchae, proc. spinosi C7–Th12",
+  "u": "laterální clavicula, acromion, spina scapulae",
+  "f": "elevace, addukce a deprese lopatky; stabilizace, vzestupná rotace"
+ },
+ {
+  "id": "m-rhomboideus-major",
+  "name": "m. rhomboideus major",
+  "z": "proc. spinosi Th1–Th4/5",
+  "u": "margo medialis scapulae",
+  "f": "addukce (retrakce) a elevace lopatky"
+ },
+ {
+  "id": "m-rhomboideus-minor",
+  "name": "m. rhomboideus minor",
+  "z": "proc. spinosi C6–C7",
+  "u": "margo medialis scapulae u spina scapulae",
+  "f": "addukce (retrakce) a elevace lopatky"
+ },
+ {
+  "id": "m-iliacus",
+  "name": "m. iliacus",
+  "z": "fossa iliaca",
+  "u": "trochanter minor",
+  "f": "flexe, zevní rotace, pomocná addukce kyčle"
+ },
+ {
+  "id": "m-psoas-major",
+  "name": "m. psoas major",
+  "z": "těla Th12–L5 a meziobratlové ploténky, proc. transversi Lp",
+  "u": "trochanter minor",
+  "f": "flexe, zevní rotace, pomocná addukce kyčle"
+ },
+ {
+  "id": "m-gluteus-maximus",
+  "name": "m. gluteus maximus",
+  "z": "os ilium, crista iliaca, os sacrum, os coccygis, fascia thoracolumbalis",
+  "u": "tuberositas glutea, tractus iliotibialis",
+  "f": "extenze, zevní rotace; horní snopce abdukce, dolní addukce; fixace extenze kolena"
+ },
+ {
+  "id": "m-gluteus-medius",
+  "name": "m. gluteus medius",
+  "z": "lopata os ilium až po crista iliaca",
+  "u": "trochanter major",
+  "f": "abdukce; vnitřní i zevní rotace podle snopců; stabilizace pánve"
+ },
+ {
+  "id": "m-gluteus-minimus",
+  "name": "m. gluteus minimus",
+  "z": "zevní plocha lopaty os ilium",
+  "u": "trochanter major",
+  "f": "abdukce a především vnitřní rotace"
+ },
+ {
+  "id": "m-piriformis",
+  "name": "m. piriformis",
+  "z": "přední plocha os sacrum",
+  "u": "trochanter major",
+  "f": "zevní rotace v extenzi, abdukce ve flexi"
+ },
+ {
+  "id": "m-tensor-fasciae-latae",
+  "name": "m. tensor fasciae latae",
+  "z": "SIAS",
+  "u": "Tractus iliotibialis",
+  "f": "flexe, abdukce a vnitřní rotace kyčle; stabilizace kolena"
+ },
+ {
+  "id": "m-adductor-magnus",
+  "name": "m. adductor magnus",
+  "z": "tuber ischiadicum, ramus inferior ossis pubis, ramus ossis ischii",
+  "u": "labium mediale lineae asperae, tuberculum adductorium",
+  "f": "addukce, extenze zadní části; pomocné rotace"
+ },
+ {
+  "id": "m-pronator-teres",
+  "name": "m. pronator teres",
+  "z": "epicondylus medialis humeri, proc. coronoideus ulnae",
+  "u": "corpus radii",
+  "f": "pronace předloktí, flexe lokte"
+ },
+ {
+  "id": "m-supinator",
+  "name": "m. supinator",
+  "z": "epicondylus lateralis humeri, lig. collaterale radiale, lig. anulare radii, ulna",
+  "u": "přední plocha proximálního radia",
+  "f": "supinace předloktí"
+ },
+ {
+  "id": "m-flexor-carpi-radialis",
+  "name": "m. flexor carpi radialis",
+  "z": "Epicondylus medialis humeri",
+  "u": "báze II. a III. metakarpu",
+  "f": "palmární flexe, radiální dukce zápěstí; pomocná flexe lokte"
+ },
+ {
+  "id": "m-flexor-carpi-ulnaris",
+  "name": "m. flexor carpi ulnaris",
+  "z": "epicondylus medialis humeri, zadní okraj ulny",
+  "u": "os pisiforme",
+  "f": "palmární flexe, ulnární dukce zápěstí; pomocná flexe lokte"
+ },
+ {
+  "id": "m-tibialis-anterior",
+  "name": "m. tibialis anterior",
+  "z": "zevní plocha tibie, membrana interossea cruris",
+  "u": "os cuneiforme mediale, báze I. metatarzu",
+  "f": "dorzální flexe, supinace (inverze) nohy"
+ },
+ {
+  "id": "m-tibialis-posterior",
+  "name": "m. tibialis posterior",
+  "z": "membrana interossea cruris, tibia a fibula",
+  "u": "os naviculare, spodní plocha ossa cuneiformia",
+  "f": "plantární flexe a inverze nohy; podpora podélné klenby"
+ },
+ {
+  "id": "m-fibularis-longus",
+  "name": "m. fibularis longus",
+  "z": "horní polovina fibuly",
+  "u": "plantární strana os cuneiforme mediale, báze I. metatarzu",
+  "f": "everze, abdukce a plantární flexe; podpora příčné klenby"
+ }
+]

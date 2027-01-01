@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pohyb ve 3D · Kartičky</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14161b;color:#f5f4f0;font:15px/1.5 system-ui,sans-serif;color-scheme:dark;--a:#72e3c9;--line:#ffffff1a;--sub:#b4bdc9}
+main{width:min(1360px,96%);margin:auto}nav,.row,.controls,.tags{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{padding:16px 0;justify-content:space-between}a{color:inherit;text-underline-offset:3px}nav a{text-decoration:none}a:hover{color:var(--a)}
+h1,h2,p{margin:0}h1{font-size:clamp(20px,2vw,29px);letter-spacing:-.04em}h2{font-size:22px;line-height:1.2}
+button,select{font:inherit;font-weight:550;border:1px solid var(--line);border-radius:11px;background:#2c303a;color:inherit;padding:9px 13px;cursor:pointer;min-width:0}button:hover,select:hover{border-color:var(--a)}
+button:disabled{opacity:.5;cursor:default}button.on,#play{color:#102a26;background:var(--a)}select{display:block;width:100%;margin-top:5px;text-overflow:ellipsis}
+.layout{display:grid;grid-template-columns: minmax(0,1fr) clamp(315px,29vw,380px);gap:14px}
+aside,article{background:#1e2129;border:1px solid var(--line);border-radius:21px;overflow:hidden}
+aside{padding:20px;display:flex;flex-direction:column;gap:14px}article{display:flex;flex-direction:column;position:relative}
+#stage{position:relative;flex:1;background:radial-gradient(ellipse at center,#32434b,#1a242e 65%,#161d26);min-height:clamp(465px,64dvh,810px)}
+canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#viewbar{position:absolute;top:14px;left:14px;right:14px;justify-content:space-between;pointer-events:none}
+#viewbar button,#views{font-size:13px;width:auto;background:#18212bea;pointer-events:auto;margin:0;padding:8px 11px}
+#caption{position:absolute;bottom:89px;left:16px;right:16px;pointer-events:none;text-shadow:0 1px 5px #000;background:#141b24bd;border-radius:14px;padding:10px 15px;width:fit-content;max-width:95%}
+#status{position:absolute;inset:0;display:grid;place-content:center;background:#1a222d;text-align:center;padding:24px}
+.tags{font-size:12px;gap:14px;color:var(--sub);padding-top:10px}.tags b{color:#35edd0}.tags span:nth-child(2) b{color:#ffc15e}.tags span:nth-child(3) b{color:#8bcaff}
+.controls{padding:16px;gap:12px}input{accent-color:var(--a);cursor:pointer}input[type=range]{min-width:60px;flex:1;width:90px}output{min-width:49px;font-variant-numeric:tabular-nums}
+#play{min-width:110px}label,small,footer,summary{font-size:13px;color:var(--sub)}summary{cursor:pointer}
+#side button{flex:1;font-size:14px;padding:9px 4px}#tip,#result{padding:13px;background:#72e3c90d;border-left:3px solid var(--a);border-radius:4px 12px 12px 4px}
+#info{font-size:14px}#info p{margin:8px 0}#info b,#caption small,h1 span{color:var(--a)}.prefs{border-top:1px solid var(--line);padding-top:12px}
+#answers{display:grid;gap:8px}#answers button{text-align:left}footer{padding:14px 0 25px;line-height:1.7}footer summary{color:#e7b782}
+[hidden]{display:none!important}
+@media(max-width:820px){.layout{display:flex;flex-direction:column}main{width:96%}nav{padding:10px 0;font-size:13px}#stage{min-height:clamp(333px,49dvh,550px)}aside{padding:14px;gap:10px}#caption{bottom:8px;left:8px;padding:6px 10px}h2{font-size:17px}#viewbar{left:8px;right:8px;top:8px}#viewbar button,#views{padding:7px 9px}.controls{gap:6px;padding:10px}#play{min-width:80px;padding:8px;font-size:13px}#zero{padding:8px}select{font-size:16px}.tags{padding-top:4px}h1{font-size:18px}nav button{padding:7px;font-size:13px}}
+@media(max-width:820px){#caption{position:static;background:#1a242e;width:100%;max-width:100%;border-radius:0;padding:6px 12px}#stage{min-height:clamp(305px,43dvh,520px)}}
+</style></head>
+<body><main>
+<nav><a href="../anatomie.html">← Anatomie</a><h1>Pohyb ve <span>3D</span></h1><button id="quiz">Poznej pohyb</button></nav>
+<section class="layout"><article>
+<div id="stage"><canvas aria-label="Interaktivní model. Tažením otáčej, kolečkem přibližuj." tabindex="0"></canvas>
+<div id="viewbar" class="row"><select id="views" aria-label="Pohled"><option value="reset">Detail svalu</option><option value="0">Zepředu</option><option value="180">Zezadu</option><option value="-90">Zprava</option><option value="90">Zleva</option><option value="all">Celé tělo</option></select>
+<div class="row"><button id="out" aria-label="Oddálit">−</button><button id="in" aria-label="Přiblížit">+</button><button id="home" aria-label="Výchozí pohled">⌂</button></div></div>
+
+<div id="status" role="status">Načítám anatomický model…</div></div>
+<div id="caption"><small id="label"></small><h2 id="title"></h2></div><div class="controls"><button id="play">▶ Přehrát</button><button id="zero" aria-label="Na začátek">↤</button><input id="phase" type="range" min="0" max="100" step="0.1" value="0" aria-label="Průběh pohybu"><output id="pct">0 %</output><button id="speed" aria-label="Rychlost přehrávání">1×</button></div>
+</article>
+<aside>
+<label>Oblast<select id="area"></select></label>
+<div id="study"><label>Sval<select id="muscle"></select></label>
+<label style="display:block;margin-top:12px">Pohyb a fixace<select id="action"></select></label></div>
+<div id="side" class="row"><button data-side="1">Pravá</button><button data-side="-1">Levá</button><button data-side="0">Obě</button></div>
+<div id="test" hidden><h2>Který sval se může zapojit?</h2><p id="score"></p><div id="answers"></div><p id="result" aria-live="polite" hidden></p><button id="next" hidden>Další pohyb →</button></div>
+<p id="tip"></p>
+<div id="prefs" class="prefs"><div class="row"><label><input id="guides" type="checkbox" checked> Body a směr tahu</label><label><input id="xray" type="checkbox"> Průhledné kosti</label><label><input id="context" type="checkbox"> Okolní svaly</label></div>
+<div class="tags"><span><b>●</b> Začátek</span><span><b>●</b> Úpon</span><span><b>┄</b> Osa pohybu</span><span id="track" hidden>● Stopa čéšky</span></div></div>
+<details id="info"><summary>Začátek, úpon a funkce z kartičky</summary><div id="facts"></div></details>
+<a href="../index.html?subject=muscle">Zpět na svalové kartičky →</a>
+</aside></section>
+<footer>Tažením otáčej, kolečkem nebo dvěma prsty přibližuj. Dvěma prsty nebo se Shiftem model posuneš. Procenta udávají průběh ukázky.
+<details><summary>Jak číst model a zdroje</summary>Výuková animace se zjednodušenými osami, deformací svalů a ilustrativním rozsahem. Body jsou orientační zástupci úponových ploch, šipka spojuje body přímo a nezachycuje ohyb šlach. U kombinovaných pohybů vidíš hlavní osu. Při oboustranné akci jsou značky vpravo. Okolní svaly tvoří výběr pro orientaci. Funkce vycházejí z kartiček, varianty fixace ukazují jejich využití. Model neslouží k měření síly ani rozsahu pohybu.<br>
+Upravený model <a href="https://github.com/Charleeh/ecorche">Écorché</a> (výběr struktur, zrcadlení, přebarvení, animace) · BodyParts3D © The Database Center for Life Science · Z-Anatomy, Gauthier Kervyn · <a href="https://github.com/Charleeh/ecorche/blob/main/ATTRIBUTION.md">Původ geometrie</a> · Model a jeho adaptace <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="./license">Three.js MIT</a>.</details></footer>
+</main><script type="module" src="./app.js"></script></body></html>
